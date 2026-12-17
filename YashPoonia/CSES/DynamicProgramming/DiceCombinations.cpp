@@ -12,7 +12,7 @@ int main(){
         for(int j=1;j<=6;j++){
             if(i-j >= 0){
                 dp[i] = (dp[i] + dp[i-j])%MOD;
-            }
+            } 
         }
     }
     cout << dp[n] << endl;
