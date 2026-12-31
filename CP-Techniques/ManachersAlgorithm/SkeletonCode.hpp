@@ -44,4 +44,4 @@ struct manacher{
             return 0;
         }
     }
-} m;
+};
